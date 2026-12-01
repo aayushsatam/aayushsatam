@@ -91,19 +91,19 @@ Computer Engineering student building practical solutions in<br/>
     <td><b>ASTITVA</b></td>
     <td>AI based whatsapp integrated business module for everyday business tasks</td>
     <td align="center"><a href="https://github.com/aayushsatam/ASTITVA">Link ↗</a></td>
-    <td align="center">—</td>
+    <td align="center"><a href="https://astitva-sigma.vercel.app">Demo ↗</a></td>
   </tr>
   <tr>
     <td><b>Rowdy Momos Cafe</b></td>
     <td>Immersive and attractive restaurant chain showcase</td>
     <td align="center"><a href="https://github.com/aayushsatam/rowdy-momos-cafe">Link ↗</a></td>
-    <td align="center">—</td>
+    <td align="center"><a href="https://rowdymomos.netlify.app">Demo ↗</a></td>
   </tr>
   <tr>
     <td><b>Personal Portfolio</b></td>
     <td>—</td>
     <td align="center"><a href="https://github.com/aayushsatam/AAYUSH-PORTFOLIO">Link ↗</a></td>
-    <td align="center">—</td>
+    <td align="center"><a href="https://aayush-portfolio-two-beta.vercel.app/">Demo ↗</a></td>
   </tr>
 </table>
 </div>
