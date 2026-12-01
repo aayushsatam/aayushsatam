@@ -89,13 +89,13 @@ Computer Engineering student building practical solutions in<br/>
   </tr>
   <tr>
     <td><b>ASTITVA</b></td>
-    <td>—</td>
+    <td>AI based whatsapp integrated business module for everyday business tasks</td>
     <td align="center"><a href="https://github.com/aayushsatam/ASTITVA">Link ↗</a></td>
     <td align="center">—</td>
   </tr>
   <tr>
     <td><b>Rowdy Momos Cafe</b></td>
-    <td>—</td>
+    <td>Immersive and attractive restaurant chain showcase</td>
     <td align="center"><a href="https://github.com/aayushsatam/rowdy-momos-cafe">Link ↗</a></td>
     <td align="center">—</td>
   </tr>
