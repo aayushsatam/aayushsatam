@@ -1,0 +1,75 @@
+<svg width="900" height="300" viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aayush Satam, Computer Engineer">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity=".7"/>
+      <stop offset="45%" stop-color="#334155" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity=".7"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity=".42"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity=".16"/>
+    </pattern>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+    .hi{font-size:13px;font-weight:600;fill:#5eead4;letter-spacing:6px}
+    .first{font-size:68px;font-weight:800;fill:#f8fafc;letter-spacing:1px}
+    .last{font-size:68px;font-weight:800;fill:url(#ink);letter-spacing:1px}
+    .role{font-size:17px;fill:#94a3b8;letter-spacing:2px}
+    .tag{font-size:12px;font-weight:600;fill:#e2e8f0;letter-spacing:1px}
+    .core{font-size:30px;font-weight:700;fill:#f8fafc}
+    .in{animation:slide .9s cubic-bezier(.2,.7,.2,1) both}
+    .a{animation-delay:.1s}.b{animation-delay:.25s}.c{animation-delay:.4s}.d{animation-delay:.55s}
+    .glow{animation:breathe 5s ease-in-out infinite}
+    @keyframes slide{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+  </style>
+
+  <rect width="900" height="300" rx="20" fill="#070a13"/>
+  <rect width="900" height="300" rx="20" fill="url(#dots)"/>
+  <circle class="glow" cx="680" cy="150" r="145" fill="url(#halo)"/>
+  <rect x=".75" y=".75" width="898.5" height="298.5" rx="19.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <!-- name block -->
+  <text class="hi in a" x="64" y="76">HELLO, I'M</text>
+  <text class="first in b" x="60" y="146">Aayush</text>
+  <text class="last in c" x="60" y="218">Satam</text>
+  <text class="role in d" x="64" y="256">Computer Engineer</text>
+
+  <!-- orbit system -->
+  <g transform="translate(680 150)" fill="none">
+    <circle r="62" stroke="#818cf8" stroke-opacity=".45"/>
+    <circle r="108" stroke="#60a5fa" stroke-opacity=".28" stroke-dasharray="3 7"/>
+    <g>
+      <circle cx="62" cy="0" r="5" fill="#5eead4"/>
+      <circle cx="-62" cy="0" r="3" fill="#c084fc"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle cx="0" cy="-108" r="4" fill="#c084fc"/>
+      <circle cx="0" cy="108" r="4" fill="#60a5fa"/>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+    </g>
+    <circle r="38" fill="#0f172a" stroke="url(#ink)" stroke-width="2"/>
+  </g>
+  <text class="core" x="680" y="160" text-anchor="middle">&lt;/&gt;</text>
+
+  <g text-anchor="middle">
+    <rect x="525" y="62" width="86" height="30" rx="15" fill="#0f172a" stroke="#5eead4" stroke-opacity=".6"/>
+    <text class="tag" x="568" y="81">AI / ML</text>
+    <rect x="750" y="62" width="86" height="30" rx="15" fill="#0f172a" stroke="#60a5fa" stroke-opacity=".6"/>
+    <text class="tag" x="793" y="81">CLOUD</text>
+    <rect x="525" y="208" width="86" height="30" rx="15" fill="#0f172a" stroke="#818cf8" stroke-opacity=".6"/>
+    <text class="tag" x="568" y="227">WEB</text>
+    <rect x="750" y="208" width="86" height="30" rx="15" fill="#0f172a" stroke="#c084fc" stroke-opacity=".6"/>
+    <text class="tag" x="793" y="227">DATA</text>
+  </g>
+</svg>
