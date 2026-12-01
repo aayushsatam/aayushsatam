@@ -79,7 +79,7 @@ Computer Engineering student building practical solutions in<br/>
     <td><b>RouteMate</b></td>
     <td>Ride-sharing with route matching and fare splitting</td>
     <td align="center"><a href="https://github.com/aayushsatam/Routemateapp">Code ↗</a></td>
-    <td align="center">—</td>
+    <td align="center">Coming soon</td>
   </tr>
   <tr>
     <td><b>Tejas Sales &amp; Service</b></td>
@@ -101,7 +101,7 @@ Computer Engineering student building practical solutions in<br/>
   </tr>
   <tr>
     <td><b>Personal Portfolio</b></td>
-    <td>—</td>
+    <td>My Dual personality preview</td>
     <td align="center"><a href="https://github.com/aayushsatam/AAYUSH-PORTFOLIO">Link ↗</a></td>
     <td align="center"><a href="https://aayush-portfolio-two-beta.vercel.app/">Demo ↗</a></td>
   </tr>
